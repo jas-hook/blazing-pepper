@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Blazing Pepper</title>
+<style>
+  :root { color-scheme: light dark; }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0; min-height: 100vh;
+    font: 16px/1.6 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    display: flex; flex-direction: column; align-items: center; justify-content: center;
+    text-align: center; padding: 2rem;
+    background: #fff; color: #1a1a1a;
+  }
+  @media (prefers-color-scheme: dark) {
+    body { background: #121212; color: #ececec; }
+    a.card { background: #1e1e1e; border-color: #333; }
+    a.card:hover { border-color: #e8502a; }
+  }
+  h1 { font-size: clamp(2rem, 6vw, 3rem); margin: 0 0 .25rem; letter-spacing: -.02em; }
+  .pepper { color: #e8502a; }
+  p.tag { color: #888; margin: 0 0 2.5rem; }
+  .links { display: flex; gap: 1rem; flex-wrap: wrap; justify-content: center; }
+  a.card {
+    display: block; padding: 1rem 1.75rem; border-radius: 12px;
+    border: 1px solid #e2e2e2; background: #fafafa; color: inherit;
+    text-decoration: none; font-weight: 600; transition: border-color .15s;
+  }
+  a.card:hover { border-color: #e8502a; }
+  footer { margin-top: 3rem; color: #999; font-size: .85rem; }
+</style>
+</head>
+<body>
+  <h1>Blazing<span class="pepper"> Pepper</span></h1>
+  <p class="tag">Small, thoughtful apps.</p>
+  <div class="links">
+    <a class="card" href="/support/">Support</a>
+    <a class="card" href="/privacy/">Privacy</a>
+  </div>
+  <footer>&copy; 2026 Blazing Pepper</footer>
+</body>
+</html>
